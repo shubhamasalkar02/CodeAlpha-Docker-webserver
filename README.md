@@ -45,11 +45,11 @@ CodeAlpha-Docker-WebServer/
 ├── README.md
 │
 └── screenshots/
-    ├── 01-docker-container.png
-    ├── 02-docker-image.png
-    ├── 03-terminal-build.png
-    ├── 04-terminal-curl.png
-    └── 05-website.png
+    ├── Docker-Container.png
+    ├── Docker-Image.png
+    ├── Terminal-build.png
+    ├── Terminal-curl.png
+    └── website.png
 ## ⚙️ Project Implementation
 
 ### 1. Create Docker Image
@@ -85,19 +85,19 @@ http://localhost:8085
 ## 📸 Project Screenshots
 
 ### 1. Docker Container
-![Docker Container](screenshots/01-docker-container.png)
+![Docker Container](screenshots/Docker-Container.png)
 
 ### 2. Docker Image
-![Docker Image](screenshots/02-docker-image.png)
+![Docker Image](screenshots/Docker-Image.png)
 
 ### 3. Terminal Build
-![Terminal Build](screenshots/03-terminal-build.png)
+![Terminal Build](screenshots/Terminal-build.png)
 
 ### 4. Terminal CURL Output
-![Terminal CURL](screenshots/04-terminal-curl.png)
+![Terminal CURL](screenshots/Terminal-curl.png)
 
 ### 5. Website Preview
-![Website](screenshots/05-website.png)
+![Website](screenshots/website.png)
 ## 🔍 Troubleshooting
 
 ### Container is not starting
