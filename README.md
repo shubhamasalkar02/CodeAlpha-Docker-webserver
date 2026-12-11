@@ -19,27 +19,37 @@ The website is hosted inside a lightweight Nginx Alpine Docker container. This p
 
 ## 🏗️ Project Architecture
 
-User Browser
-     |
-     v
-localhost:8085
-     |
-     v
-Docker Container
-     |
-     v
-Nginx Web Server
-     |
-     v
-Static HTML Website
-
+              User Browser
+                   |
+                   | HTTP Request
+                   v
+             localhost:8085
+                   |
+                   | Port Mapping
+                   v
+             Docker Container
+                   |
+                   v
+              Nginx Server
+                   |
+                   v
+             Static HTML Website
 ## 📂 Project Structure
 
 CodeAlpha-Docker-WebServer/
 │
 ├── Dockerfile
+│
 ├── index.html
-└── README.md
+│
+├── README.md
+│
+└── screenshots/
+    ├── 01-docker-container.png
+    ├── 02-docker-image.png
+    ├── 03-terminal-build.png
+    ├── 04-terminal-curl.png
+    └── 05-website.png
 ## ⚙️ Project Implementation
 
 ### 1. Create Docker Image
