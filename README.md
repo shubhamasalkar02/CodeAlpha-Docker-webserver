@@ -36,7 +36,6 @@ The website is hosted inside a lightweight Nginx Alpine Docker container. This p
              Static HTML Website
 ## 📂 Project Structure
 
-'''text
 CodeAlpha-Docker-WebServer/
 │
 ├── Dockerfile
@@ -50,8 +49,7 @@ CodeAlpha-Docker-WebServer/
     ├── Docker-Image.png
     ├── Terminal-build.png
     ├── Terminal-curl.png
-    └── website.png
-'''    
+    └── website.png  
 ## ⚙️ Project Implementation
 
 ### 1. Create Docker Image
